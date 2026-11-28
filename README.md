@@ -108,9 +108,7 @@
 <!-- ================= OBJETIVOS FUTUROS ================= -->
 <h2 align="center">🎯 Objetivos Futuros</h2>
 <div align="center">
-  <img src="https://img.shields.io/badge/Especialista_em_Pentest-000000?style=for-the-badge&logo=hackaday&logoColor=8A2BE2" />
-  <img src="https://img.shields.io/badge/CISO_(Gerente_de_Seguran%C3%A7a)-000000?style=for-the-badge&logo=securityscorecard&logoColor=8A2BE2" />
-  <img src="https://img.shields.io/badge/Desenvolvimento_Mobile-000000?style=for-the-badge&logo=android&logoColor=8A2BE2" />
+<p> Fazer alguma coisa legal para garotas</p>
 </div>
 
 <br>
